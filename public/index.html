@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090b14">
+<title>ALEJO AI PHOTO</title>
+<style>
+:root{--bg:#090b14;--panel:#111625;--panel2:#171e30;--line:#273149;--text:#f4f6ff;--muted:#98a3ba;--purple:#8b5cf6;--cyan:#35d9e8;--green:#42d99a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% -10%,#30205c 0,transparent 35%),radial-gradient(circle at 0 35%,#102b43 0,transparent 30%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh}
+.wrap{width:min(960px,100%);margin:auto;padding:22px 16px 50px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:11px}.logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--purple),var(--cyan));display:grid;place-items:center;font-size:23px;box-shadow:0 8px 28px #6d4be455}.brand b{font-size:16px;letter-spacing:1.2px}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:2px}.status{font-size:11px;color:#a8f5d4;border:1px solid #287b60;background:#12372e;padding:7px 10px;border-radius:30px}
+.hero{text-align:center;margin:22px auto 25px;max-width:660px}.eyebrow{display:inline-flex;gap:7px;align-items:center;color:#c8b8ff;background:#21183b;border:1px solid #483276;border-radius:30px;padding:6px 11px;font-size:11px;font-weight:700;letter-spacing:1px}.hero h1{font-size:clamp(30px,7vw,52px);line-height:1.04;margin:17px 0 12px;letter-spacing:-1.8px}.grad{background:linear-gradient(90deg,#b18aff,#4de2ec);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);margin:0;font-size:14px}
+.card{background:linear-gradient(180deg,#151c2c,#101625);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 20px 60px #0005}.upload{border:1.5px dashed #465575;border-radius:18px;min-height:190px;display:flex;align-items:center;justify-content:center;text-align:center;padding:22px;cursor:pointer;background:linear-gradient(135deg,#151c30aa,#17142aaa);transition:.2s}.upload:hover{border-color:var(--cyan);background:#18243a}.upload .upicon{font-size:36px;margin-bottom:8px}.upload b{display:block;font-size:16px}.upload span{color:var(--muted);font-size:12px}.upload input{display:none}
+.preview{display:none;margin-top:16px}.preview img{width:100%;max-height:430px;object-fit:contain;border-radius:14px;background:#080b12}.fileline{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--muted);font-size:12px;margin-top:9px}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}.control{background:#0c1220;border:1px solid var(--line);border-radius:14px;padding:12px}.control label{display:block;color:var(--muted);font-size:11px;margin-bottom:7px}.control select{width:100%;background:#182238;color:white;border:1px solid #34415d;border-radius:9px;padding:10px;font:inherit}
+.check{display:flex;align-items:center;gap:9px;color:#dbe4f5;font-size:13px;margin-top:14px}.check input{accent-color:var(--purple);width:17px;height:17px}
+.btn{width:100%;border:0;border-radius:13px;padding:15px 18px;margin-top:17px;color:#080b14;font-weight:800;font-size:15px;background:linear-gradient(100deg,#b18aff,#4de2ec);cursor:pointer;box-shadow:0 10px 30px #5d67dc33}.btn:disabled{opacity:.45;cursor:not-allowed}.hint{font-size:11px;color:var(--muted);text-align:center;margin:10px 0 0}
+.progress{display:none;margin-top:15px;padding:13px;background:#101d2a;border:1px solid #24465a;border-radius:12px;color:#bcecf1;font-size:13px}.spin{display:inline-block;width:14px;height:14px;border:2px solid #ffffff44;border-top-color:var(--cyan);border-radius:50%;vertical-align:-2px;margin-right:8px;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.result{display:none;margin-top:18px}.result h2{font-size:17px;margin:0 0 12px}.result img{width:100%;max-height:480px;object-fit:contain;border-radius:14px;background:#080b12}.actions{display:flex;gap:10px}.actions a,.actions button{flex:1;text-align:center;text-decoration:none;border:1px solid #34415d;border-radius:12px;padding:12px;color:#fff;background:#1a2438;font-weight:700;font-size:13px}
+.error{display:none;margin-top:13px;padding:12px;border-radius:12px;background:#3a1b26;border:1px solid #873c51;color:#ffd5df;font-size:13px}.foot{text-align:center;color:#71809a;font-size:11px;margin-top:22px}
+@media(max-width:520px){.wrap{padding:17px 13px 35px}.card{padding:13px}.controls{grid-template-columns:1fr 1fr}.status{font-size:10px}.hero{margin-top:15px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="top"><div class="brand"><div class="logo">✦</div><div><b>ALEJO AI PHOTO</b><small>AI IMAGE ENHANCER</small></div></div><div class="status">● MOTOR IA ONLINE</div></header>
+<section class="hero"><div class="eyebrow">✧ INTELIGENCIA ARTIFICIAL</div><h1>Tu foto, <span class="grad">en otra calidad.</span></h1><p>Mejora resolución, nitidez y rostros con un solo toque.</p></section>
+<section class="card">
+<label class="upload" id="dropzone" for="file"><div><div class="upicon">📸</div><b>Selecciona una fotografía</b><span>JPG, PNG o WEBP · Recomendado hasta 10 MB</span><input id="file" type="file" accept="image/jpeg,image/png,image/webp"></div></label>
+<div class="preview" id="preview"><img id="original" alt="Fotografía original"><div class="fileline"><span id="filename">Imagen seleccionada</span><button id="remove" type="button" style="background:none;border:0;color:#ff9cae">Quitar</button></div></div>
+<div class="controls"><div class="control"><label for="scale">AUMENTAR RESOLUCIÓN</label><select id="scale"><option value="2">2× · Más rápido</option><option value="4" selected>4× · Máxima mejora</option></select></div><div class="control"><label for="format">FORMATO DE SALIDA</label><select id="format"><option value="png">PNG · Alta calidad</option><option value="jpg">JPG · Menor tamaño</option></select></div></div>
+<label class="check"><input id="faces" type="checkbox" checked> Mejorar rostros con IA</label>
+<button class="btn" id="enhance" disabled>✦ MEJORAR CON INTELIGENCIA ARTIFICIAL</button>
+<p class="hint">El procesamiento requiere internet y puede tener un pequeño costo por imagen.</p>
+<div class="progress" id="progress"><span class="spin"></span><span id="progressText">Preparando fotografía…</span></div>
+<div class="error" id="error"></div>
+<div class="result" id="result"><h2>✨ Fotografía mejorada</h2><img id="output" alt="Resultado mejorado"><div class="actions"><a id="download" download="alejo-ai-photo.png">↓ Descargar resultado</a><button id="again" type="button">Mejorar otra</button></div></div>
+</section>
+<p class="foot">ALEJO AI PHOTO · Tus fotos se procesan mediante un servicio externo de IA.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);let selected=null,originalUrl=null,resultUrl=null;
+function clearResult(){ $('result').style.display='none';$('error').style.display='none';if(resultUrl){URL.revokeObjectURL(resultUrl);resultUrl=null;}}
+function setFile(file){if(!file)return;if(!['image/jpeg','image/png','image/webp'].includes(file.type)){showError('Selecciona una imagen JPG, PNG o WEBP.');return;}if(file.size>10*1024*1024){showError('La imagen supera 10 MB. Elige una fotografía más pequeña.');return;}selected=file;clearResult();if(originalUrl)URL.revokeObjectURL(originalUrl);originalUrl=URL.createObjectURL(file);$('original').src=originalUrl;$('filename').textContent=file.name;$('preview').style.display='block';$('dropzone').style.display='none';$('enhance').disabled=false;}
+function showError(msg){$('error').textContent=msg;$('error').style.display='block';}
+$('file').addEventListener('change',e=>setFile(e.target.files[0]));
+$('remove').onclick=()=>{selected=null;$('file').value='';$('preview').style.display='none';$('dropzone').style.display='flex';$('enhance').disabled=true;clearResult();};
+$('again').onclick=()=>{clearResult();$('enhance').scrollIntoView({behavior:'smooth',block:'center'});};
+$('enhance').onclick=async()=>{if(!selected)return;clearResult();$('error').style.display='none';$('enhance').disabled=true;$('progress').style.display='block';$('progressText').textContent='Enviando fotografía al motor de IA…';
+try{
+ const dataUrl=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(selected);});
+ $('progressText').textContent='La inteligencia artificial está mejorando tu fotografía…';
+ const response=await fetch('/api/enhance',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({image:dataUrl,scale:Number($('scale').value),face_enhance:$('faces').checked})});
+ const data=await response.json();if(!response.ok)throw new Error(data.error||'No se pudo procesar la imagen.');
+ let url=data.output;if(!url)throw new Error('El servicio no devolvió una imagen.');$('progressText').textContent='Cargando resultado…';
+ const img=await fetch(url);if(!img.ok)throw new Error('No se pudo descargar el resultado generado.');let blob=await img.blob();
+ if($('format').value==='jpg' && blob.type!=='image/jpeg'){const bitmap=await createImageBitmap(blob);const canvas=document.createElement('canvas');canvas.width=bitmap.width;canvas.height=bitmap.height;canvas.getContext('2d').drawImage(bitmap,0,0);blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',0.94));}
+ resultUrl=URL.createObjectURL(blob);
+ $('output').src=resultUrl;$('download').href=resultUrl;$('download').download='alejo-ai-photo.'+($('format').value==='jpg'?'jpg':'png');$('result').style.display='block';
+}catch(err){showError(err.message||'Ocurrió un error. Revisa tu conexión y vuelve a intentarlo.');}
+finally{$('progress').style.display='none';$('enhance').disabled=!selected;}
+};
+const dz=$('dropzone');dz.addEventListener('dragover',e=>{e.preventDefault();dz.style.borderColor='#35d9e8';});dz.addEventListener('dragleave',()=>dz.style.borderColor='');dz.addEventListener('drop',e=>{e.preventDefault();dz.style.borderColor='';setFile(e.dataTransfer.files[0]);});
+</script>
+</body></html>
